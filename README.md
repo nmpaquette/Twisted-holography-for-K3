@@ -2,7 +2,7 @@
 
 Natalie M. Paquette
 
-These notes collect a few additional computations, sanity checks and small extensions of [my paper with V. Fernández and B. Williams](https://arxiv.org/abs/2404.14318) (FPW).
+These notes collect a few additional computations, sanity checks and small extensions of [my paper with V. Fernández and B. Williams](https://arxiv.org/abs/2404.14318) (FPW). I hope a reader interested in the methods of twisted holography will find these additions pedagogically useful.
 
 ## Notes
 
