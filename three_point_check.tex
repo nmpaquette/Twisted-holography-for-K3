@@ -1,0 +1,355 @@
+\documentclass[11pt]{amsart}
+
+% The layout follows FPW.
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[mathcal]{eucal}
+\usepackage{mathpazo}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A three-point function check of twisted holography on K3},
+ pdfauthor={Natalie M. Paquette},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true}
+\textwidth=14.5cm
+\oddsidemargin=1cm
+\evensidemargin=1cm
+\setlength{\parskip}{7pt}
+\setlength{\headsep}{20pt}
+\linespread{1.2}
+\numberwithin{equation}{section}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\widowpenalty=10000
+\clubpenalty=10000
+\allowdisplaybreaks[2]
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{\texttt{#1}}}
+
+\title[A three-point function check on K3]%
+{A three-point function check of twisted holography on K3}
+\author{Natalie M. Paquette}
+\date{}
+\begin{document}
+\begin{abstract}
+We use the planar OPEs of Fern\'andez, Paquette and Williams to
+compute a ratio of products of OPE coefficients in the D1--D5
+CFT on K3. For currents of spins $r/2,3/2,3/2$ we find $(r-1)/(r+1)$,
+in agreement with the known three-point functions of chiral primaries.
+\end{abstract}
+\maketitle
+
+\section{A prediction of the chiral algebra}\label{sec:two}
+
+In \cite{FPW} (FPW) we used Koszul duality to compute the singular
+terms in the planar OPEs of the half-twisted D1--D5 CFT on K3. Koszul duality computes these OPEs using the dual twisted
+supergravity. As we remarked at the beginning of \S5 of that paper,
+the OPE of two chiral primaries is regular. Their descendants under
+the left-moving R-symmetry, however, can have singular OPEs. The
+ones we will use are quarter-BPS and survive the half-twist, since
+we take cohomology with respect to a right-moving supercharge.
+
+Let us first explain the choice of three-point functions. Take a
+chiral primary of left-moving spin $r/2$ and consider its OPE with
+either of the two components of a spin-$3/2$ multiplet of weights
+$m=\pm 1/2$. We would like to keep a chiral primary on the right
+hand side. Since it is highest weight, its spin (and hence its
+conformal weight) is $r/2+m$. Both descendants still have conformal
+weight $3/2$. The order of the pole is therefore
+\[
+ \frac r2+\frac32-\left(\frac r2+m\right)=\frac32-m.
+\]
+The double pole lowers the spin by $1/2$, and the simple pole
+raises it by $1/2$.
+
+We will take two successive OPEs, first lowering the spin and then
+raising it, or vice versa. In our example, we will end up with the same
+operator in either order. The normalization of the intermediate
+operator cancels between the two OPE coefficients, and those of the
+remaining operators cancel upon taking the ratio of the two products.
+We can compare this ratio directly with the three-point functions of
+Pakman and Sever \cite{PS}, without first fixing the relative
+normalizations of the operators on the two sides.
+
+\newpage
+\subsection{The two OPEs}
+Recall that the currents $J_a[r,s]$ of FPW have conformal weight
+and left-moving $SU(2)_R$ spin $(r+s)/2$, with $m=(r-s)/2$.
+We will need just two cohomology labels.
+In the notation of FPW (5.0.10)--(5.0.12) these are
+\begin{equation}\label{labels}
+ J_0[r,s]=\Tr_R J[r,s],\qquad
+ J_\nu[r,s]=\Tr_R(\nu J[r,s]),\qquad \nu=\frac{F}{4\pi^2},
+\end{equation}
+where $R=H^\bullet(K3)$ and $\Tr_R$ denotes integration over K3.
+The subscript $0$ denotes the zeroth Fourier component, i.e.\ the
+label $1\in R$. In the duality frame of FPW \S2.5 the brane charge
+is $F\in H^2(K3)$ and $N=\tfrac12\Tr_R(F^2)$. We keep $r\geq 3$
+fixed and take $N$ large.
+
+The zero mode $K^-_0$ of the left-moving $SU(2)_R$ current
+$K^-=\tfrac12 J_0[0,2]$ lowers $m$ by one. Acting once and twice
+with $K^-_0$ on $J_0[3,0]$ gives $3J_0[2,1]$ and $6J_0[1,2]$,
+respectively. For the double and simple poles described above
+we find
+\begin{equation}\label{opes}
+\begin{aligned}
+ J_0[d,0](z)J_0[1,2](w)&\supset
+       \frac{d}{(z-w)^2}J_\nu[d-1,0](w),\\
+ J_a[d,0](z)J_0[2,1](w)&\supset
+       -\frac{d}{z-w}J_a[d+1,0](w).
+\end{aligned}
+\end{equation}
+To compute the double pole, we have simply set $(r,s,k,l)=(d,0,1,2)$ in
+the OPE with one insertion of the backreaction: FPW (B.5.3). The simple pole is the tree-level OPE of
+FPW (5.6.1) (with the sign reversed, since we write $J(z)J(w)$
+instead of $J(w)J(z)$ in this note). We will use it for both labels in \eqref{labels}.
+
+Starting with $J_0[r,0]$, we use each of the OPEs \eqref{opes}
+once. We put the second operator above each arrow and the OPE
+coefficient below it:
+\begin{equation}\label{paths}
+\begin{aligned}
+ J_0[r,0]&\;\xrightarrow[r]{\quad J_0[1,2]\quad}\; J_\nu[r-1,0]
+             \;\xrightarrow[-(r-1)]{\quad J_0[2,1]\quad}\;J_\nu[r,0],\\[4pt]
+ J_0[r,0]&\;\xrightarrow[-r]{\quad J_0[2,1]\quad}\; J_0[r+1,0]
+             \;\xrightarrow[r+1]{\quad J_0[1,2]\quad}\;J_\nu[r,0].
+\end{aligned}
+\end{equation}
+In either order, the backreaction contributes once, which produces the factor of $\nu$ in the final operator $J_\nu[r,0]$. Taking
+the ratio of the products of the coefficients on the two lines gives
+\begin{equation}\label{ratio}
+ \frac{r\,[-(r-1)]}{(-r)(r+1)}=\frac{r-1}{r+1}.
+\end{equation}
+For instance, for $r=3$ the two products are $-6$ and $-12$.
+We should thus find that the contribution with intermediate spin
+one is half that with intermediate spin two.\footnote{Here we have
+selected just one intermediate multiplet in each order. Checking
+the Jacobi identity would of course require the other multiplets
+and their descendants as well.}
+
+\newpage
+
+\section{Comparison with the three-point functions of chiral primaries}
+\label{sec:three}
+
+Let us recover the ratio \eqref{ratio} from the three-point functions of
+\cite{PS}. We need only identify $J_0[d,0]$, $J_\nu[d,0]$ and their $SU(2)_R$ descendants in the single-particle spectrum.
+
+\subsection{Identification of the operators}
+In the symmetric orbifold notation, a chiral primary
+$\cO_n^{(p,q)}$ associated to a cycle of length $n$ and a class in
+$H^{p,q}(K3)$ has weights $(h,\bar h)=((n+p-1)/2,(n+q-1)/2)$.
+For $J_a[d,0]$ we have $h=d/2$ and $\bar h=(d-2+\deg a)/2$.
+Consequently, $J_0[d,0]$ has $h-\bar h=1$, whereas $J_\nu[d,0]$ is a
+scalar. Up to normalization, the identifications are
+\begin{equation}\label{dictionary}
+\begin{aligned}
+ J_0[d,0]&\longleftrightarrow \cO_{d-1}^{(2,0)},\\
+ J_\nu[d,0]&\longleftrightarrow
+ \Sigma_d:=\cO_{d+1}^{(0,0)}
+        +\sqrt{\frac{d+1}{d-1}}\,\cO_{d-1}^{(2,2)} .
+\end{aligned}
+\end{equation}
+The second identification requires a little more input. Of the 22
+scalars of dimension $d\geq 2$, the 21 directions orthogonal to $F$
+transform in the vector representation of $SO(21)$ and the direction
+of $F$ is the singlet. We have used Taylor's expression for the
+singlet \cite[(4.1), (4.3)]{Taylor}, normalizing the coefficient
+of the longer cycle to one.\footnote{In terms of the unit-normalized
+singlet, $\Sigma_d=\sqrt{2d/(d-1)}\,\cO_d^\Sigma$. The four
+three-point functions we use are nonextremal in the dimensions
+$h+\bar h$, so we need only the single-particle identification
+at this order \cite{Taylor}.}
+
+In particular, $J_0[1,2]$ and $J_0[2,1]$ correspond to the
+$m=-1/2$ and $m=1/2$ components of $\cO_2^{(2,0)}$, which we
+denote by $V_-$ and $V_+$, respectively. Both are highest weight
+on the right. Since all our inputs are $SO(21)$ singlets, we can
+read off the coefficient of $\Sigma_d$ simply by computing that
+of $\cO_{d+1}^{(0,0)}$.
+
+This choice of normalization is particularly convenient on the first
+line of \eqref{paths}, where we encounter the scalar singlet twice.
+Indeed, the two cycles in $\Sigma_{r-1}$ have lengths $r$ and $r-2$.
+Only the first can give a cycle of length $r+1$ in the OPE with $V_+$.
+The three-point function with cycle lengths $(r-2,2,r+1)$ vanishes
+by the $SU(2)$ fusion rules.\footnote{The spins in the bosonic
+$SU(2)$ WZW model are $(n_i-1)/2$ \cite[(4.10), (4.60)]{DP}.
+In particular $n_3\leq n_1+n_2-1$. We work in the unflowed sector
+and take the fivebrane charge sufficiently large at fixed spins.
+We check the shorter cycles directly in Appendix~\ref{app:components}.}
+For each ordering of OPEs, this means we need only three-point functions with
+cycle lengths $(r-1,2,r)$, followed by $(r,2,r+1)$. Any factor
+depending only on the cycle lengths will drop out of the ratio.
+It remains to keep track of the cohomology labels.
+
+\newpage
+\subsection{The comparison}
+We have reduced the problem to computing the coefficient of
+$\cO_{n+1}^{(p',0)}$ in the OPE of $\cO_n^{(p,0)}$ with $V_\pm$.
+By the formula for the conformal weights, the order of the pole is
+$k=1+(p-p')/2$. For the double pole we must take $p=2$, $p'=0$,
+and for the simple pole we have either $p=p'=0$ or $p=p'=2$.
+
+To read off the coefficient of $W=\cO_{n+1}^{(p',0)}$, we can insert
+its lowest weight component $W^-$ at infinity, and then divide by the
+two-point function. From \cite[(9)]{PS} we obtain
+\begin{equation}\label{single}
+\begin{aligned}
+ &\frac{\langle\cO_n^{(p,0)}(1)V_\pm(0)W^-(\infty)\rangle}
+       {\langle W(0)W^-(\infty)\rangle}\\
+ &\qquad =-\sqrt{\frac{n+1}{6Nn}}\,
+ \frac{(-1)^k}{2g_{p'}}\big(3+(p-1)n+(p'-1)(n+1)\big).
+\end{aligned}
+\end{equation}
+Here $g_0=1$, $g_2=-1$ are the two-point pairings in the denominator.
+We give the derivation, including the relative sign, in
+Appendix~\ref{app:components}.
+
+Let us drop the common factor $-\sqrt{(n+1)/(6Nn)}$ in
+\eqref{single}. For the double pole, the expression in parentheses
+is $3+n-(n+1)=2$, so the remaining coefficient is simply one.
+For the simple poles we find
+\[
+ \begin{aligned}
+ p=p'=0\qquad &-\tfrac12\big(3-n-(n+1)\big)=n-1,\\
+ p=p'=2\qquad &\phantom{-}\tfrac12\big(3+n+(n+1)\big)=n+2.
+ \end{aligned}
+\]
+For the OPE of $\Sigma_{r-1}$ with $V_+$ we use the first of these
+with $n=r$, and for that of $\cO_{r-1}^{(2,0)}$ with $V_+$ we use
+the second with $n=r-1$. Thus the analogue of \eqref{paths} in the notation of \cite{PS} is
+\begin{equation}\label{cftpaths}
+\begin{aligned}
+ \cO_{r-1}^{(2,0)}&\;\xrightarrow[1]{\quad V_-\quad}\; \Sigma_{r-1}
+                \;\xrightarrow[r-1]{\quad V_+\quad}\; \Sigma_r,\\[4pt]
+ \cO_{r-1}^{(2,0)}&\;\xrightarrow[r+1]{\quad V_+\quad}\; \cO_r^{(2,0)}
+                \;\xrightarrow[1]{\quad V_-\quad}\; \Sigma_r .
+\end{aligned}
+\end{equation}
+Restoring the square roots multiplies both products by
+$\tfrac1{6N}\sqrt{(r+1)/(r-1)}$. Comparing with \eqref{paths},
+we find
+\[
+ \underbrace{\frac{1\cdot(r-1)}{(r+1)\cdot 1}}_{\text{D1--D5 CFT}}
+ =
+ \underbrace{\frac{r\,[-(r-1)]}{(-r)(r+1)}}_{\text{FPW}}
+ =\frac{r-1}{r+1}
+\]
+as predicted. For $r=3$ the two products in the CFT conventions are
+$\sqrt{2}/(3N)$ and $2\sqrt{2}/(3N)$, again in the ratio $1/2$.
+
+\newpage
+\appendix
+\section{Conventions for the three-point functions}\label{app:components}
+
+We give a few details of the extraction of \eqref{single} from
+\cite{PS}. We will also check explicitly that the shorter cycles
+occur with the relative coefficients in \eqref{dictionary}.
+
+\subsection{The choice of components}
+Let the three operators have cycle lengths $n_i$ and cohomology
+labels $(p_i,q_i)$, and put $\epsilon_i=p_i-1$,
+$\bar\epsilon_i=q_i-1$. We use only labels $0,2$ in each chirality.
+As in \S\ref{sec:three} we take $W_1,W_3$ highest weight on both
+the left and the right, and $W_3^-$ lowest weight on both sides.
+Then \cite[(9)]{PS} gives
+\begin{equation}\label{ps}
+ \langle W_1(1)V_\pm(0)W_3^-(\infty)\rangle
+ =\frac{(-1)^k(1+\sum_i\epsilon_i n_i)
+                (1+\sum_i\bar\epsilon_i n_i)}
+        {4\sqrt{3N n_1 n_2 n_3}} .
+\end{equation}
+Here $n_2=2$, $(p_2,q_2)=(2,0)$ and $k=h_1+h_2-h_3$.
+At this order in our large-$N$ expansion, we can just replace the number $N+1$ of copies by $N$.
+
+To see the origin of $(-1)^k/\sqrt3$, recall that in the
+polarization variable $y$ of \cite[(2)--(3)]{PS} the component
+of weight $m$ comes with $\sqrt{\binom{2h}{h-m}}\,y^{h-m}$.
+For our spin-$3/2$ operator we have $h_2-m_2=k$, so the binomial coefficient
+is three for either choice of $V_\pm$. Restoring the positions
+as in \cite[(4.37)--(4.42)]{DP}, the holomorphic dependence is
+\[
+ \left(\frac{y_{12}}{z_{12}}\right)^k
+ \left(\frac{y_{23}}{z_{23}}\right)^{2h_2-k}
+ \left(\frac{y_{31}}{z_{31}}\right)^{2h_1-k}.
+\]
+Setting $y_1=0$ and taking the lowest weight at infinity leaves
+$(-y_2)^k$, since $z_{12}=1$. On the right, $\bar h_3=\bar h_1+\bar h_2$
+and the corresponding factor is one.
+
+\subsection{The two-point function}
+To obtain the OPE coefficient we must divide \eqref{ps} by
+$\langle W_3(0)W_3^-(\infty)\rangle$. With the phases of the
+worldsheet fermions in \cite[(3.6), (3.44), (4.28)]{DP} this
+bilinear pairing is $\epsilon_3\bar\epsilon_3$. Indeed, changing a
+$0$ to a $2$ in one chirality replaces $\psi(x)$ by $\chi(y)$,
+where $x$ is the boundary coordinate we have called $z$.
+The two fermion propagators are proportional, with the same
+constant, to $x_{12}^2$ and $-y_{12}^2$, respectively. To set the pairing to one as in
+\cite[(4)]{PS} one must also multiply each $(2,0)$ or $(0,2)$
+insertion in \eqref{ps} by $i$.
+
+One can check this sign by replacing $V_\pm$ with the $m=0$
+component of $\cO_1^{(2,0)}$, i.e.\ the R-symmetry current $K^3$
+up to normalization. Take $W_1=W_3$ of cycle length $n$. Replacing
+$\sqrt3$ by $\sqrt2$ in \eqref{ps} and dropping the common factor
+$-1/\sqrt{2N}$ gives
+\[
+ \frac{(2+2\epsilon n)(2\bar\epsilon n)}{4n}
+   =2h\,\epsilon\bar\epsilon .
+\]
+Dividing by the two-point function gives $2h$ for all four choices
+of cohomology label, as required by the Ward identity.
+
+For the three-point functions in \eqref{single} the two factors in
+the numerator of \eqref{ps} are $3+(p-1)n+(p'-1)(n+1)$ and
+$1-n-2-(n+1)=-2(n+1)$. Dividing by $g_{p'}$ gives \eqref{single}.
+
+\subsection{The shorter cycles}
+In the main text we read off the coefficient of $\Sigma_n$ from
+that of $\cO_{n+1}^{(0,0)}$. Let us check that we obtain the
+same answer using $\cO_{n-1}^{(2,2)}$.
+
+Consider first the double pole of $\cO_n^{(2,0)}$ with $V_-$.
+For the longer cycle the two factors in the numerator of \eqref{ps}
+are $2$ and $-2(n+1)$, while for the shorter cycle they are
+$2(n+1)$ and $-2$. This means that the only difference comes from the factor
+of $1/\sqrt{n_3}$ in \eqref{ps}. In the order
+$\cO_{n+1}^{(0,0)},\cO_{n-1}^{(2,2)}$ we find
+\[
+ -\frac{n+1}{\sqrt{6Nn}}
+ \left(\frac1{\sqrt{n+1}},\frac1{\sqrt{n-1}}\right).
+\]
+For instance, the first double pole in \eqref{cftpaths} has $n=2$
+when $r=3$. The two coefficients are then
+$-1/(2\sqrt N)$ and $-\sqrt3/(2\sqrt N)$, precisely in the ratio
+in $\Sigma_2$.
+
+For the simple pole of $\Sigma_{n-1}$ with $V_+$, both terms in
+$\Sigma_{n-1}$ contribute to the coefficient of
+$\cO_{n-1}^{(2,2)}$. Including the relative factor
+$\sqrt{n/(n-2)}$ in \eqref{dictionary} we find
+\[
+ \frac{1}{\sqrt{6Nn(n-1)}}
+ -\sqrt{\frac{n}{n-2}}\,
+       \frac{n(n-2)}{\sqrt{6N(n-2)(n-1)}}
+ =\frac{1-n^2}{\sqrt{6Nn(n-1)}} .
+\]
+This is again $\sqrt{(n+1)/(n-1)}$ times the coefficient of the
+longer cycle, as required by \eqref{dictionary}.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{FPW}
+V.~E.~Fern\'andez, N.~M.~Paquette and B.~R.~Williams,
+\emph{Twisted holography on $\mathrm{AdS}_3\times S^3\times K3$
+\& the planar chiral algebra}, \arxiv{2404.14318}.
+\bibitem{PS}
+A.~Pakman and A.~Sever,
+\emph{Exact $\mathcal N=4$ correlators of $\mathrm{AdS}_3/\mathrm{CFT}_2$}, \arxiv{0704.3040}.
+\bibitem{Taylor}
+M.~Taylor, \emph{Matching of correlators in $\mathrm{AdS}_3/\mathrm{CFT}_2$}, \arxiv{0709.1838}.
+\bibitem{DP}
+A.~Dabholkar and A.~Pakman, \emph{Exact chiral ring of $\mathrm{AdS}_3/\mathrm{CFT}_2$}, \arxiv{hep-th/0703022}.
+\end{thebibliography}
+\end{document}
