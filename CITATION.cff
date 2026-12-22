@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite these notes as indicated below."
+title: "Notes on twisted holography for AdS₃ × S³ × K3"
+authors:
+  - family-names: Paquette
+    given-names: Natalie M.
+url: "https://github.com/nmpaquette/Twisted-holography-for-K3"
+date-released: "2026-12-21"
+preferred-citation:
+  type: generic
+  title: "Notes on twisted holography for AdS₃ × S³ × K3"
+  authors:
+    - family-names: Paquette
+      given-names: Natalie M.
+  year: 2026
+  url: "https://github.com/nmpaquette/Twisted-holography-for-K3"
