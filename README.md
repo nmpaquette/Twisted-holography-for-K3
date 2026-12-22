@@ -16,7 +16,9 @@ The left-moving R-symmetry descendants of chiral primaries we consider here are 
 
 ### Comparison with [Gaberdiel and Li](https://arxiv.org/abs/2506.14655v2)
 
-*Appearing shortly.*
+[PDF](gaberdiel_li.pdf) · [TeX](gaberdiel_li.tex)
+
+A spin-two primary appears in the simple pole of the planar OPE of two spin-$3/2$ primaries in FPW. We use the associativity equations of Gaberdiel and Li to predict the contribution of a spin-one multiplet to the OPE of this spin-two primary with itself. We check this prediction in twisted supergravity at second order in the backreaction of the branes.
 
 ## Under construction
 

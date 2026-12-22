@@ -1,0 +1,786 @@
+\documentclass[11pt]{amsart}
+
+% The layout follows FPW.
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage[mathcal]{eucal}
+\usepackage{mathpazo}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={K3 OPEs in the conventions of Gaberdiel and Li},
+ pdfauthor={Natalie M. Paquette},
+ pdfdisplaydoctitle=true,bookmarksnumbered=true}
+\textwidth=14.5cm
+\textheight=8.5in
+\addtolength{\topmargin}{-18pt}
+\oddsidemargin=1cm
+\evensidemargin=1cm
+\setlength{\parskip}{4pt}
+\setlength{\headsep}{20pt}
+\linespread{1.2}
+\numberwithin{equation}{section}
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\widowpenalty=10000
+\clubpenalty=10000
+\allowdisplaybreaks[2]
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\p}{\partial}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{\texttt{#1}}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\weq}{\ \longleftrightarrow\ }
+\newcommand{\lin}{\mathrm{lin}}
+
+\title[Comparison with Gaberdiel and Li]%
+{Simple comparisons with the work of Gaberdiel and Li}
+\author{Natalie M. Paquette}
+\date{}
+\begin{document}
+\begin{abstract}
+In the half-twisted D1--D5 CFT on K3, a spin-two primary
+appears in the simple pole of the planar OPE of two spin-$3/2$
+primaries. We use this OPE and the associativity equations of
+Gaberdiel and Li to predict the contribution of a spin-one
+multiplet to the OPE of the spin-two primary with itself.
+In twisted supergravity, this contribution arises at second order
+in the backreaction of the branes, which is a two-loop bulk-defect diagram. We can check the prediction
+very simply in the twisted bulk, by taking Lie brackets of vector fields on the K3 conifold. We also record the dictionary between the FPW and GL chiral algebra operators.
+\end{abstract}
+\maketitle
+
+\section{The zeroth Fourier components}\label{sec:gl}
+
+At the end of \S6.5 of \cite{FPW} (FPW) we suggested comparing
+the planar OPEs we computed using Koszul duality with those
+obtained by bootstrapping the chiral algebra. Let us do so,
+starting with the last example considered there.
+
+Gaberdiel and Li \cite{GL} (GL) study an extension of the small
+$\mathcal N=4$ superconformal algebra by one short multiplet
+for each spin $s=3/2,2,\ldots$, motivated by the chiral algebra
+of four-dimensional $\mathcal N=4$ super Yang--Mills theory.
+In the half-twisted D1--D5 CFT studied in FPW, we actually have one such
+multiplet for each choice of cohomology class of K3. Following the discussion
+of (1.7) in GL, one might try keeping just the zeroth Fourier
+components of the generators of FPW.\footnote{In (1.7) the compactification
+is on $T^4$. See footnote~4 of GL for K3.}
+
+For $a\in R=H^\bullet(K3)$ we use the notation of FPW (5.0.10)--(5.0.12),
+\begin{equation}\label{labels}
+ J_a[r,s]=\Tr_R(aJ[r,s]),\qquad J_0[r,s]=\Tr_R J[r,s],
+ \qquad \nu=\frac{F}{4\pi^2},
+\end{equation}
+where $\Tr_R$ denotes integration over K3 and $F\in H^2(K3)$ is
+the brane charge in the duality frame of FPW \S2.5. The subscript
+$0$, which we often suppress, denotes the label $1\in R$. We use
+the same convention for $G_\alpha,G_\gamma$ and $T$.
+Recall that $J_a[r,s]$ has conformal weight and left-moving
+$SU(2)_R$ spin $(r+s)/2$, with $SU(2)_R$ weight $m=(r-s)/2$.
+
+Let us take the highest and lowest weight components of a
+spin-$3/2$ primary. Combining FPW (5.6.1) and (6.5.22) we find
+\begin{equation}\label{first}
+\begin{aligned}
+ \left.J[3,0](z)J[0,3](w)\right|_{\lin}
+ &\simeq -9\frac{J[2,2]}{z-w}
+ +9\frac{J_\nu[1,1]}{(z-w)^2}\\
+ &\quad+\frac{9}{2}\frac{\p J_\nu[1,1]}{z-w}
+ +3\frac{T_\nu[0,0]}{z-w}.
+\end{aligned}
+\end{equation}
+Here we have kept the terms linear in the generators and their
+derivatives. Already at first order in the backreaction of the
+branes, the zeroth Fourier components fail to close under the
+OPE, since both $J_\nu$ and $T_\nu$ appear in \eqref{first}.
+
+We can nevertheless make use of the associativity equations
+of GL. Notice that $J[2,2]$ in the simple pole is the weight-zero
+component of a spin-two primary. We will use its coefficient
+to predict the triple and double poles in the OPE of the
+highest and lowest weight components $J[4,0]$ and $J[0,4]$
+at order $F^2$. We will first compare the numerical coefficients, 
+and then restore the cohomology labels using twisted supergravity.
+
+Then, we will check this prediction \eqref{ans} by taking Lie brackets
+of vector fields on the K3 conifold and by using a Jacobi identity
+for three global modes. In a separate note we will compute both
+terms directly using Koszul duality.
+
+\section{The change of basis}\label{sec:basis}
+
+For this computation we need only match the superconformal
+primaries and the bosonic generators of the small $\mathcal N=4$
+algebra. We work at planar order, before removing the free
+fields of FPW \S6.2. Recall that at tree level
+\begin{equation}\label{tree}
+ J_a[r,s](z)J_b[k,l](w)\big|_{\rm tree}
+ \simeq \frac{sk-rl}{z-w}J_{ab}[r+k-1,s+l-1] .
+\end{equation}
+The change of sign relative to FPW (5.6.1) is due to our
+ordering $J(z)J(w)$, with all operators on the right hand side
+evaluated at $w$.
+
+Comparing with GL (A.1)--(A.5), we have
+\begin{equation}\label{sca}
+ K^+=-\tfrac12 J[2,0],\qquad K^-=\tfrac12 J[0,2],\qquad
+ K^3=\tfrac12 J[1,1],\qquad L=T[0,0].
+\end{equation}
+Indeed, the double poles in $J[1,1]J[1,1]$ and $J[2,0]J[0,2]$
+have coefficients $2N$ and $-4N$, respectively, where
+$N=\tfrac12\Tr_R(F^2)$ (FPW (6.4.5)). Thus the coefficients
+in $K^3K^3$ and $K^+K^-$ are $N/2$ and $N$, i.e.\ $k=N$ and
+$c=6N$.
+
+Let us normalize the highest weight component $W^{(s)}_s$ in GL
+to be $J[2s,0]$ to linear order. To obtain the other components
+we simply act with $K^-_0$. For example, acting
+twice on $J[4,0]$ gives $12J[2,2]$ by \eqref{tree}, whereas
+acting twice on $W^{(2)}_2$ gives $2\sqrt6\,W^{(2)}_0$ by
+GL (A.7). Thus
+\begin{equation}\label{weights}
+ W^{(2)}_0\weq\sqrt6\,J[2,2],\qquad
+ W^{(3/2)}_{-1/2}\weq\sqrt3\,J[1,2],
+\end{equation}
+where for the second equality we acted once with $K^+_0$
+on $J[0,3]$. In Appendix~\ref{app:mult} we give the linear change
+of basis for the full multiplet and explain how to impose the
+affine-primary condition.
+
+\section{The associativity equations of Gaberdiel and Li}\label{sec:assoc}
+
+We will use the coefficients of $T_\nu[0,0]$ and $J[2,2]$ in
+\eqref{first} to fix the normalizations of the spin-$3/2$ and
+spin-two primaries, respectively, in GL. For the moment, let's
+simply compare the numbers multiplying the operators.
+
+\subsection{The two-point functions}
+Recall that GL factor out the Clebsch--Gordan coefficients
+in defining both the OPE coefficients $C^u_{s_1,s_2}$ and the
+two-point coefficients $n_s$. In particular, the two-point
+function of the highest and lowest weight components of a
+spin-$s$ primary has coefficient $n_s/\sqrt{2s+1}$, where
+$1/\sqrt{2s+1}$ is the Clebsch--Gordan coefficient for the
+singlet (GL (A.27)--(A.28)).
+
+By the Ward identities, to leading order at large $c$,
+\begin{equation}\label{ward}
+ W^{(s)}_s(z) W^{(s)}_{-s}(w)\supset
+ \frac{2s\,n_s}{c\sqrt{2s+1}}
+ \left(\frac{6K^3(w)}{(z-w)^{2s-1}}
+             +\frac{L(w)}{(z-w)^{2s-2}}\right).
+\end{equation}
+Indeed, acting with $K^3_1$ or $L_2$ on
+$W^{(s)}_s(1)W^{(s)}_{-s}(0)|0\rangle$ and taking the vacuum
+expectation value gives $s$ times the two-point function in
+either case. For $L_2$, the two terms in the commutator give
+$3s-2s=s$. We then divide by $k/2$ or $c/2$, respectively,
+and use $c=6k$.%
+\footnote{At finite $c$ one must also take into account the
+overlap of $L$ with the normal-ordered product of two currents,
+as in GL (3.14)--(3.15).}
+
+Comparing with the coefficient of $T_\nu[0,0]$ in \eqref{first}
+gives $3n_{3/2}/(2c)=3$, i.e.\ $n_{3/2}/c=2$. Since
+$6K^3=3J[1,1]$, we also recover the coefficient $9$ of
+$J_\nu[1,1]$.
+
+Consider next the term $-9J[2,2]$ in the simple pole.
+The Clebsch--Gordan coefficient coupling these two spin-$3/2$
+states to the spin-two state of weight zero is $1/2$.
+Using \eqref{weights}, we find
+\begin{equation}\label{glcs}
+ -9=\frac{\sqrt6}{2}\,C^2_{3/2,3/2},
+ \qquad\text{i.e.}\qquad C^2_{3/2,3/2}=-3\sqrt6 .
+\end{equation}
+We can now use the associativity equation GL (3.25) to determine
+$n_2$. To leading order at large $c$ it reads
+\begin{equation}\label{square}
+ 54=\big(C^2_{3/2,3/2}\big)^2
+ =-18\sqrt5\,\frac{(n_{3/2}/c)^2}{n_2/c},
+ \qquad\text{whence}\qquad \frac{n_2}{c}=-\frac{4\sqrt5}{3}.
+\end{equation}
+Putting $s=2$ in \eqref{ward} gives $-16/3$ for the coefficient
+of $T[0,0]$ and three times this, i.e.\ $-16$, for $J[1,1]$.
+Thus we have simply multiplied the coefficients $9$ and $3$
+in \eqref{first} by $-16/9$. We will see this factor directly
+in the Lie bracket of vector fields on the K3 conifold.
+
+\subsection{A check using the mixed OPE}
+We can check GL (3.19) using one other OPE which will enter
+the Jacobi identity in \S\ref{sec:jacobi}. From FPW (B.5.3),
+\begin{equation}\label{second}
+ J[3,0](z)J[0,4](w)\supset\frac{12J_\nu[1,2]}{(z-w)^2}.
+\end{equation}
+In this case the Clebsch--Gordan coefficient is $\sqrt{2/5}$,
+so by \eqref{weights} we find
+$C^{3/2}_{3/2,2}=12/(\sqrt3\sqrt{2/5})=2\sqrt{30}$.
+Combining this with \eqref{glcs} gives
+\begin{equation}\label{product}
+ C^2_{3/2,3/2}\,C^{3/2}_{3/2,2}
+ =-36\sqrt5=-18\sqrt5\,\frac{n_{3/2}}{c},
+\end{equation}
+as required to leading order at large $c$.
+
+\section{Two insertions of the backreaction}\label{sec:two}
+
+Let us now restore the cohomology labels. In \eqref{square}, 
+we divided by $n_2$. It is important here that the $n_s$ are
+two-point coefficients in GL. In the K3 theory, even the central
+term in the OPE of two spin-one currents with labels $a,b$ is
+proportional to $\Tr_R(F^2ab)$, and vanishes if either label is
+$\nu$ or $\nu^2$.
+
+For the terms linear in those generators that contribute to the
+global symmetry algebra, there is a simple prescription.
+In the OPE of fields with labels $a,b$ in multiplets of spins
+$s_1,s_2$, the term in the spin-$u$ multiplet has label
+\begin{equation}\label{rule}
+ ab\,\nu^{\,s_1+s_2-u-1}.
+\end{equation}
+The spin of a multiplet refers to its bottom component.
+
+Recall from FPW (2.5.13) that the K3 conifold is given by
+\[
+ \det\begin{pmatrix}
+ w_1&w_2\\
+ u_1&u_2
+ \end{pmatrix}
+ =w_1u_2-w_2u_1=\nu.
+\]
+The even part of the global symmetry algebra consists of
+volume-preserving vector fields along the fibers of the conifold
+over $R$, and the odd part of two copies of its ring of functions
+(FPW \S3.4).
+The bracket is $R$-bilinear. The only further dependence on $F$
+comes from replacing $w_1u_2-w_2u_1$ by $\nu$.
+Giving each coordinate degree one,
+we see that the vector fields in the spin-$s$ multiplet have
+degree $2s-2$, counting a derivative as $-1$. The odd generators are
+polynomials of degree $2s-1$.\footnote{We assign these functions
+degree one less than their polynomial degree. Indeed, in the
+bracket of two such functions we contract their differentials
+with the inverse of the residue volume form, a three-form of
+degree two under this scaling (FPW (3.4.3)).}
+Since the determinant has degree two, a term proportional to
+$\nu^j$ must have $2u-2+2j=(2s_1-2)+(2s_2-2)$, giving \eqref{rule}.%
+\footnote{One can keep track of the same grading in GL by
+rescaling the fields in each spin-$s$ multiplet by $t^{s-1}$.
+The coefficient of a field in the spin-$u$ multiplet then
+acquires a factor $t^{s_1+s_2-u-1}$. Here $t$ is a nonzero
+number, whereas $\nu^3=0$ in $R$.}
+
+For instance, in \eqref{product} take the three operators to
+have labels $a,1,1$. The first OPE leaves $a$ unchanged and
+the second multiplies it by $\nu$. Therefore, the product of the two
+structure constants acts on $R$ by multiplication by $-36\sqrt5\,\nu$.
+
+In the OPE of $J[4,0]$ with $J[0,4]$ we have $s_1=s_2=2$.
+Since $J[1,1]$ and $T[0,0]$ belong to the same spin-one
+multiplet, we set $u=1$ in \eqref{rule} for both terms.
+So, both carry the label $\nu^2$. Including the descendants
+fixed by M\"obius invariance, we predict
+\begin{equation}\label{ans}
+\begin{aligned}
+ &\left.J[4,0](z)J[0,4](w)\right|_{F^2,\lin}\\
+ &\quad\simeq -16\left(\frac{J_{\nu^2}[1,1]}{(z-w)^3}
+ +\frac{\p J_{\nu^2}[1,1]}{2(z-w)^2}
+ +\frac{\p^2 J_{\nu^2}[1,1]}{6(z-w)}\right)\\
+ &\qquad\quad-\frac{16}{3}\left(\frac{T_{\nu^2}[0,0]}{(z-w)^2}
+ +\frac{\p T_{\nu^2}[0,0]}{2(z-w)}\right).
+\end{aligned}
+\end{equation}
+In particular, the fields on the right hand side belong to
+a different multiplet from the R-symmetry currents and the
+stress tensor in \eqref{sca}.
+
+\section{Two checks using the global symmetry algebra}\label{sec:global}
+
+To isolate the triple pole in \eqref{ans}, multiply the OPE by
+$(z-w)^2$ and take the residue in $z$ at $w$ and then in $w$ at
+the origin. For the double pole we multiply instead by $z-w$.
+(The second residue gets rid of all the total derivatives.)
+Recall that the double pole also contains $16J_\nu[2,2]$
+at first order in the backreaction (FPW (B.5.3)). Throughout
+this section we will keep only the terms linear in the generators, and at
+planar order.
+
+Recall from FPW \S\S3.4 and 5.7 that the modes of a field of
+conformal weight $h$ which preserve the vacua at $0$ and
+$\infty$ are
+\begin{equation}\label{modes}
+ \cO_n=\frac1{2\pi i}\oint z^n\cO(z)\,\dd z,
+ \qquad 0\leq n\leq 2h-2.
+\end{equation}
+They transform as a spin-$(h-1)$ representation of the
+M\"obius algebra. For $h=2$ we have precisely the three modes
+needed to extract the triple pole.\footnote{We use
+the contour power $n$ for the generators of FPW and the mode
+number $\ell=n-h+1$ for
+those of GL. In particular $T[0,0]_0=L_{-1}$.}
+
+\subsection{Vector fields on the K3 conifold}
+Let $X_i=J[4,0]_i$ and $Y_i=J[0,4]_i$. Expanding $(z-w)^2$
+and $z-w$ and deforming the $z$ contour, we find for the two
+double residues, respectively,
+\begin{equation}\label{residues}
+ [X_2,Y_0]-2[X_1,Y_1]+[X_0,Y_2],
+ \qquad [X_1,Y_0]-[X_0,Y_1].
+\end{equation}
+We would like to relate both of these expressions to brackets
+of modes of $J[3,0]$ and $J[0,3]$.
+
+In twisted supergravity, the $SU(2)_R$ generators are
+\[
+ K^+_0=E=w_1\p_{w_2}+u_1\p_{u_2},\qquad
+ K^-_0=E'=w_2\p_{w_1}+u_2\p_{u_1}
+\]
+and $H=[E,E']=2K^3_0=J[1,1]_0$. More generally, the highest and lowest
+weight components are represented by
+\begin{equation}\label{vectors}
+ J[p,0]_i=-p\,w_1^{p-2-i}u_1^i E,\qquad
+ J[0,q]_j=q\,w_2^{q-2-j}u_2^j E',
+\end{equation}
+where $0\leq i\leq p-2$ and $0\leq j\leq q-2$. For instance,
+the tree-level $JG$ OPE gives the action of $J[p,0]_0$ on the
+odd generators, regarded as functions on the conifold. It takes
+$w_2$ to $-p w_1^{p-1}$ and $u_2$ to $-p w_1^{p-2}u_1$.
+The other modes follow by commuting with
+$L_1=u_1\p_{w_1}+u_2\p_{w_2}$, since
+\[
+ [L_1,J[p,0]_i]=(p-2-i)J[p,0]_{i+1}.
+\]
+
+We write the vector fields in \eqref{vectors} as $-p f E$ and
+$q g E'$, where $f=w_1^{p-2-i}u_1^i$ and $g=w_2^{q-2-j}u_2^j$ and further denote the derivative of $f$ along $E$ by $E(f)$. Since $E$
+differentiates only with respect to $w_2,u_2$ and $E'$ only
+with respect to $w_1,u_1$, we have $E(f)=E'(g)=0$. Thus the
+bracket depends only on the product $fg$,
+\begin{equation}\label{monomials}
+ \begin{aligned}
+ {}[fE,gE']&=fgH+fE(g)E'-gE'(f)E\\
+         &=fgH+E(fg)E'-E'(fg)E.
+ \end{aligned}
+\end{equation}
+Let us take the difference of the products of monomials in
+\eqref{vectors} for $(i+1,j)$ and $(i,j+1)$, in that order.
+We find
+\[
+ w_1^{p-3-i}u_1^i w_2^{q-3-j}u_2^j (u_1w_2-w_1u_2).
+\]
+The last factor is $-\nu$, and $E$ and $E'$ both annihilate
+the determinant. Thus
+\begin{equation}\label{reduction}
+\begin{aligned}
+ &[J[p,0]_{i+1},J[0,q]_j]-[J[p,0]_i,J[0,q]_{j+1}]\\
+ &\hspace{12mm}=-\frac{pq}{(p-1)(q-1)}\,\nu
+       [J[p-1,0]_i,J[0,q-1]_j].
+\end{aligned}
+\end{equation}
+Here $0\leq i\leq p-3$, $0\leq j\leq q-3$, and multiplication
+by $\nu$ acts on the cohomology label.
+
+Setting $p=q=4$ gives precisely the factor $-16/9$ found
+in \S\ref{sec:assoc}. For the double pole,
+\begin{equation}\label{doublebracket}
+\begin{aligned}
+ \relax[X_1,Y_0]-[X_0,Y_1]
+ &=-\frac{16}{9}\,\nu[J[3,0]_0,J[0,3]_0]\\
+ &=16J_\nu[2,2]_0-\frac{16}{3}T_{\nu^2}[0,0]_0.
+\end{aligned}
+\end{equation}
+Here we used the simple pole in \eqref{first}. Similarly the
+triple pole reduces to the double pole in \eqref{first},
+\begin{equation}\label{triple}
+\begin{aligned}
+ &\relax[X_2,Y_0]-2[X_1,Y_1]+[X_0,Y_2]\\
+ &\quad=-\frac{16}{9}\,\nu\big([J[3,0]_1,J[0,3]_0]
+                            -[J[3,0]_0,J[0,3]_1]\big)\\
+ &\quad=-16J_{\nu^2}[1,1]_0.
+\end{aligned}
+\end{equation}
+We give a direct calculation for arbitrary spins in Appendix~\ref{app:general}.
+
+\subsection{A Jacobi identity}\label{sec:jacobi}
+
+We can also recover both coefficients from a single Jacobi
+identity using only the OPEs of FPW. Recall that a normal-ordered
+product with coefficient of order $1/N$ can contribute at
+order one to an associativity equation if one of its factors
+contracts with the third operator to give a central term of
+order $N$ \cite[\S\S2.2, 2.4]{categorical}. The advantage of
+using global modes is that these central terms vanish.
+Indeed, for a quasiprimary of weight $h$ the residue of the
+pole of order $2h$ against $z^n$ is proportional to
+$\binom{n}{2h-1}=0$ in the range \eqref{modes}.
+
+Denote the two coefficients in \eqref{ans} by $c_J,c_T$.
+Taking the residues against $z^2$ and $1$ gives
+\begin{equation}\label{both}
+ \left.[X_2,Y_0]\right|_{F^2,\lin}
+ =\tfrac13 c_J J_{\nu^2}[1,1]_0+c_T T_{\nu^2}[0,0]_1.
+\end{equation}
+Here we must keep the descendants in \eqref{ans}. Integrating
+by parts gives $1-2\cdot\tfrac12+2\cdot\tfrac16=\tfrac13$
+for the first term and $2-2\cdot\tfrac12=1$ for the second.
+
+To obtain $X_2$ from the tree-level OPE \eqref{tree}, put
+$A=J[3,0]$ and $B=J[2,1]$. Then $[A_1,B_1]=-3X_2$, so that
+\begin{equation}\label{jac}
+ -3[X_2,Y_0]=[A_1,[B_1,Y_0]]-[B_1,[A_1,Y_0]].
+\end{equation}
+In the inner brackets we only need the spin-$3/2$ primary.
+Indeed, we are tensoring spins $1/2$ and $1$ under the M\"obius
+algebra, so the intermediate field has conformal weight $3/2$
+or $5/2$. To obtain a M\"obius singlet $J_{\nu^2}[1,1]_0$ in
+the outer bracket we need weight $3/2$. To obtain an $SU(2)_R$
+singlet $T_{\nu^2}[0,0]_1$ we need R-symmetry spin $3/2$.
+At weight $5/2$ the $J$ and $T$ fields have R-symmetry spins
+$5/2$ and $1/2$, respectively, so neither contributes.
+
+From \eqref{second} and its simple pole descendant we have
+\begin{equation}\label{BC}
+ [A_1,Y_0]\supset 8J_\nu[1,2]_0,\qquad
+ [B_1,Y_0]\supset \tfrac83 J_\nu[0,3]_0.
+\end{equation}
+Indeed, by M\"obius invariance the relative coefficient of
+the derivative is $(3/2-2+3/2)/3=1/3$. Integrating by parts
+then gives $12(1-1/3)=8$.
+The second bracket follows by acting with $K^-_0$ on the first,
+since $K^-_0 A=3B$ and $K^-_0 J[0,4]=0$.
+
+For the outer brackets, \eqref{first} with the second
+operator labelled by $\nu$ gives
+\[
+ \left.[A_1,J_\nu[0,3]_0]\right|_{F^2,\lin}
+ =\tfrac92 J_{\nu^2}[1,1]_0+3T_{\nu^2}[0,0]_1 .
+\]
+Since $K^+_0 A=0$ and $K^+_0J_\nu[0,3]=3J_\nu[1,2]$, acting
+first with $K^+_0$ and then with $K^-_0$ gives
+\[
+ 9[B_1,J_\nu[1,2]_0]
+   =(K^-_0 K^+_0-3)[A_1,J_\nu[0,3]_0],
+\]
+where the currents act by commutators.
+
+On the weight-zero component of a triplet $K^-_0 K^+_0$ has
+eigenvalue two, and on a singlet it vanishes. Thus the coefficients
+$9/2$ and $3$ become $-1/2$ and $-1$, respectively.
+Substituting in \eqref{jac} and comparing with \eqref{both},
+\begin{equation}\label{numbers}
+ \begin{aligned}
+ -c_J&=\tfrac83\cdot\tfrac92-8(-\tfrac12)=16,\\
+ -3c_T&=\tfrac83\cdot3-8(-1)=16.
+ \end{aligned}
+\end{equation}
+Thus $c_J=-16$ and $c_T=-16/3$, in agreement with \eqref{ans}.%
+\footnote{We have checked a Jacobi identity for the global modes.
+Associativity of the full OPE in general requires the nonlinear
+terms as well.}
+
+For K3, twisted holography fixes some of the couplings of the
+additional spin-one multiplets labelled by $\nu$ and $\nu^2$ to
+the other generators, e.g.\ \eqref{first} and \eqref{ans}.
+It would be interesting to include these multiplets in the
+bootstrap of GL, imposing the above couplings at large $c$, and
+see whether the algebra truncates at $c=6M$ for integer $M\geq 2$
+(see GL \S5).
+One might try adapting the code accompanying my work with
+V.~Fern\'andez~\cite{FP} to compute the contributions of
+normal-ordered products to the associativity equations for
+these multiplets.
+
+\appendix
+
+\section{The bracket for arbitrary spins}\label{app:general}
+
+Let us repeat the vector field computation for the OPE of
+$J[p,0]$ with $J[0,q]$. To extract the $n=0$ mode of the
+coefficient of the pole of order $d$, multiply by $(z-w)^{d-1}$
+and take both residues. Provided $1\leq d<\min(p,q)$, we obtain
+a sum of brackets of global modes,
+\begin{equation}\label{diff}
+ \sum_{i=0}^{d-1}(-1)^{d-1-i}\binom{d-1}{i}
+ [J[p,0]_i,J[0,q]_{d-1-i}].
+\end{equation}
+Putting $r=p-d$, $s=q-d$ and applying \eqref{reduction}
+$d-1$ times, we see that \eqref{diff} is simply
+\[
+ \frac{pq(-\nu)^{d-1}}{(r+1)(s+1)}
+ [J[r+1,0]_0,J[0,s+1]_0].
+\]
+This means we only need to compute the simple pole for the lower spins.
+By \eqref{monomials}, putting $S=w_1^{r-1}w_2^{s-1}$ we find
+\[
+ [J[r+1,0]_0,J[0,s+1]_0]
+ =-(r+1)(s+1)\big(SH+E(S)E'-E'(S)E\big).
+\]
+
+To express the answer in the basis of FPW, recall that
+acting $s$ times with $K^-_0=E'$ on $J[r+s,0]_0$ gives
+$\frac{(r+s)!}{r!}J[r,s]_0$. Using $[E',E]=-H$ and
+$[E',H]=2E'$, we find
+\begin{equation}\label{otherfields}
+\begin{aligned}
+ J[r,s]_0
+ &=\frac{1}{r+s-1}\big(-r(r-1)w_1^{r-2}w_2^s E
+ +rs w_1^{r-1}w_2^{s-1}H\\
+ &\hspace{39mm}+s(s-1)w_1^rw_2^{s-2}E'\big),\\
+ T[r,s]_0&=-w_1^rw_2^s(w_1\p_{u_1}+w_2\p_{u_2}).
+\end{aligned}
+\end{equation}
+The first formula applies for $r+s\geq2$ and we omit terms
+with vanishing coefficient. The normalization in the second
+line follows from $T[0,0]_0=L_{-1}$ and the tree-level $TG$ OPE.
+
+Subtracting $J[r,s]_0$ from the expression in parentheses
+leaves, for $r,s\geq2$,
+\[
+ \frac{(r-1)(s-1)}{r+s-1}w_1^{r-2}w_2^{s-2}
+ (w_1^2 E'-w_2^2 E-w_1w_2 H).
+\]
+The last factor is just
+$\nu(w_1\p_{u_1}+w_2\p_{u_2})=-\nu T[0,0]_0$.
+We obtain for \eqref{diff}
+\begin{equation}\label{all}
+ -pq(-\nu)^{d-1}
+ \left(J[r,s]_0-\nu\frac{(r-1)(s-1)}{r+s-1}T[r-2,s-2]_0\right),
+\end{equation}
+where multiplication by $\nu$ acts on the cohomology label.
+The second term is absent if $r$ or $s$ is one. For $d=1$ we
+recover the tree-level $J$ term and the $T$ term linear in the
+backreaction of FPW. For $d=2,3$ and $p,q\geq4$ the terms of
+order $F^2$ are, respectively,
+\[
+ -pq\,\frac{(p-3)(q-3)}{p+q-5}\,T_{\nu^2}[p-4,q-4]_0,
+ \qquad -pq\,J_{\nu^2}[p-3,q-3]_0.
+\]
+
+
+\subsection*{The case \texorpdfstring{$p=3$}{p = 3}}
+For $p=3$ and $q>3$ there is no $T$ term in the double pole
+since $r=1$. The two global modes of $J[3,0]$ have contour
+powers zero and one, so neither picks up a triple pole. One
+might still hope to detect it through its descendants. For a
+triple pole proportional to
+$J=J_{\nu^2}[p-3,q-3]$, M\"obius invariance gives
+\begin{equation}\label{desc}
+ J\longmapsto J+\frac{p-3}{p+q-6}(z-w)\p J
+ +\frac{(p-3)(p-2)}{2(p+q-6)(p+q-5)}(z-w)^2\p^2J .
+\end{equation}
+For $p=3$ both coefficients vanish. Thus even for $q\geq5$,
+when $J_{\nu^2}[0,q-3]$ itself has global modes, the global
+symmetry algebra does not determine the coefficient of this
+pole.
+
+\section{The short multiplets}\label{app:mult}
+
+\subsection{The linear change of basis}
+Let us complete the comparison of \S\ref{sec:basis} by
+matching the action of the global superconformal algebra on
+a short multiplet. In addition to \eqref{sca} we have, from
+FPW \S\S5.6 and 6.4 and GL (A.1)--(A.5),
+\[
+ G^{\sigma+}=2G_{\alpha,0}[e_\sigma],\qquad
+ G^{\sigma-}=-2G_{\gamma,0}[e_\sigma],\qquad
+ e_+=(1,0),\quad e_-=(0,1).
+\]
+The second index on $G^{\sigma\pm}$ is the outer automorphism
+index. As a check,
+\[
+ G^{++}(z)G^{--}(w)\simeq
+ -\frac{8N}{(z-w)^3}-\frac{8K^3}{(z-w)^2}
+ -4\frac{L+\p K^3}{z-w}.
+\]
+
+Consider a superconformal primary of spin $s=p/2$, $p\geq3$.
+For fixed indices $[r_1,r_2]$ the fields $J,G_\alpha,G_\gamma,T$
+have $SU(2)_R$ spin $(r_1+r_2)/2$ and conformal weight
+$(r_1+r_2)/2$ plus $0,1,1,2$, respectively. Thus in a given
+multiplet $r_1+r_2$ is $p$ for $J$, $p-1$ for $G_\alpha,G_\gamma$
+and $p-2$ for $T$.
+
+As in \S\ref{sec:basis} we normalize $W^{(s)}_{s,a}$ to be
+$J_a[p,0]$, where we have added the cohomology label $a$ to
+the notation of GL. Putting $B_j(m)=\sqrt{\binom{2j}{j+m}}$,
+we find to linear order
+\begin{equation}\label{dictionary}
+\begin{aligned}
+ W^{(s)}_{m,a}&\weq B_s(m)\,J_a[s+m,s-m],\\
+ W^{(s)[+]}_{m,a}&\weq
+  2\sqrt{p(p+1)}\,B_{s-1/2}(m)\,
+  G_{\alpha,a}[s+m-\half,s-m-\half],\\
+ W^{(s)[-]}_{m,a}&\weq
+ -2\sqrt{p(p+1)}\,B_{s-1/2}(m)\,
+  G_{\gamma,a}[s+m-\half,s-m-\half],\\
+ W^{(s)\uparrow}_{m,a}&\weq
+  4p\sqrt{p^2-1}\,B_{s-1}(m)\,T_a[s+m-1,s-m-1].
+\end{aligned}
+\end{equation}
+
+To see how the binomial coefficients arise, act with $K^+_0$ on
+$J_a[s+m,s-m]$. By \eqref{tree} this gives $(s-m)J_a[s+m+1,s-m-1]$,
+whereas in GL (A.7) the raising operator has matrix element
+$\sqrt{(s-m)(s+m+1)}$. Thus
+\[
+ \frac{B_s(m+1)}{B_s(m)}=\sqrt{\frac{s-m}{s+m+1}},
+ \qquad B_s(s)=1,
+\]
+and similarly for the other three representations.
+
+To fix the relative normalizations, it suffices to act with the
+supercharges on the highest weight components. For example, acting
+on $W^{(s)}_{s,a}$ with $G^{-+}_{-1/2}$ and using GL (A.14)
+and FPW \S5.6 gives
+\[
+ \sqrt{\frac{p}{p+1}}\,W^{(s)[+]}_{s-1/2,a}
+ \weq 2pG_{\alpha,a}[p-1,0] .
+\]
+Acting instead with $G^{--}_{-1/2}$ gives the third line of
+\eqref{dictionary}. Finally, from the mixed $GG$ OPE we obtain
+\[
+ \left.G^{-+}_{-1/2}W^{(s)[-]}_{s-1/2,a}\right|_{\lin}
+ \weq 4\sqrt{p(p+1)}\left((p-1)T_a[p-2,0]
+                  -\frac1p\p J_a[p-1,1]\right).
+\]
+The second term is a descendant of $W^{(s)}_{s-1,a}$. Comparing
+the coefficient of $T_a[p-2,0]$ with that of
+$W^{(s)\uparrow}_{s-1,a}$ in GL (A.16), i.e.\
+$\sqrt{(p-1)/p}$, gives the last line of \eqref{dictionary}.
+
+For the highest and lowest weight components used in
+\S\ref{sec:assoc}, only one term in the Clebsch--Gordan
+coefficient GL (A.27)--(A.28) survives, giving
+\[
+ \langle u,s_1-s_2\Vert s_1,s_1\,;\,s_2,-s_2\rangle
+ =\sqrt{\frac{(2u+1)(2s_1)!(2s_2)!}
+ {(s_1+s_2+u+1)!(s_1+s_2-u)!}} .
+\]
+
+\subsection{Affine-primary representatives}\label{app:affine}
+To see why \eqref{dictionary} requires corrections if we impose
+the affine-primary condition of GL (A.8), recall from FPW (B.5.3)
+that
+\begin{equation}\label{affine}
+ \left.K^-_1J_a[p,0]\right|_{\lin}=pJ_{\nu a}[p-2,0],
+ \qquad p\ge3 .
+\end{equation}
+The mode $K^-_1$ picks out the double pole and lies outside
+the global superconformal algebra. For example, for $p=4$ we
+should replace $J_0[4,0]$ by
+\[
+ J_0[4,0]-\frac4{k-2}\mathopen{:}K^+ J_\nu[2,0]\mathclose{:}
+ +\cdots .
+\]
+Indeed $[K^-_1,K^+_{-1}]=k-2K^3_0$ and the central term in
+$K^-(z)J_\nu[2,0](w)$ vanishes since $F^2\nu=0$. Acting with
+$K^-_1$ on the normal-ordered product therefore gives
+$(k-2)J_\nu[2,0]$ at this order. This example uses the full
+currents. To impose the affine-primary condition after removing
+the free fields of FPW \S6.2 we proceed as follows.
+
+\subsection{Removing the free factor}
+Let $X$ be a bosonic $SU(2)_R$ highest weight field of conformal
+weight $h$ equal to its spin $s$. To pass to the commutant of
+the free fields of FPW \S6.2, we need only cancel the simple
+poles of $J_0[0,1]$ and $J_\nu[0,1]$ with $X$. As in
+\eqref{labels}, the subscripts $0,\nu$ denote the classes
+$1,\nu\in R$.
+
+Indeed, recall that $h\geq m$ for any field of $SU(2)_R$
+weight $m$. Thus $J_b[1,0]$ has regular OPE with $X$, whereas
+the coefficient of a pole of order $r$ in $J_b[0,1](z)X(w)$
+has $h=s+\tfrac12-r$ and $m=s-\tfrac12$, so $r\leq1$.
+A simple pole with either $G_{\alpha,b}[0,0]$ or
+$G_{\gamma,b}[0,0]$ would give a fermionic field with $h=m$,
+absent in the K3 spectrum.
+
+Write $\delta_b X(w)=\mathop{\rm Res}_{z=w}J_b[0,1](z)X(w)$.
+In this order FPW (6.2.10) gives
+\begin{equation}\label{lowest}
+ J_b[0,1](z)J_a[1,0](w)\big|_{\rm identity}
+ =-\frac{4\pi^2\Tr_R(Fab)}{z-w}.
+\end{equation}
+Since $4\pi^2\Tr_R(F\nu)=2N$, we have
+\[
+ \delta_0 J_\nu[1,0]=\delta_\nu J_0[1,0]=-2N,\qquad
+ \delta_0 J_0[1,0]=\delta_\nu J_\nu[1,0]=0.
+\]
+Let us first cancel the simple pole of $J_0[0,1]$ with $X$.
+Since $\delta_0$ acts by a derivation,
+\[
+ \delta_0\left(X+\frac{1}{2N}\mathopen{:}J_\nu[1,0]\,\delta_0 X\mathclose{:}\right)
+ =\frac{1}{2N}\mathopen{:}J_\nu[1,0]\,\delta_0^2 X\mathclose{:},
+\]
+and similarly with $0$ and $\nu$ interchanged.
+
+The two residues commute since $J_0[0,1]$ and $J_\nu[0,1]$ have
+regular OPE with one another. Iterating gives the projection
+onto the commutant,
+\begin{equation}\label{free}
+ \pi X=\sum_{i,j\ge0}
+ \frac{\mathopen{:}J_\nu[1,0]^i J_0[1,0]^j\,\delta_0^i\delta_\nu^j X\mathclose{:}}
+ {(2N)^{i+j}\,i!\,j!}.
+\end{equation}
+To check \eqref{free}, act with $\delta_0$ on the $i$ factors of
+$J_\nu[1,0]$ in the $(i,j)$ term. This gives a factor of
+$-2Ni$ and cancels the contribution from acting on $X$ in
+the $(i-1,j)$ term.
+Similarly $\delta_\nu\pi X=0$. The sum is finite since each
+residue lowers $h$ by $1/2$.
+
+By \eqref{tree},
+$\left.\delta_b J_a[p,0]\right|_{\lin}=pJ_{ab}[p-1,0]$
+for $p>1$. For example,
+\[
+ \pi J_0[3,0]=J_0[3,0]
+ +\frac{3}{2N}\left(\mathopen{:}J_\nu[1,0]J_0[2,0]\mathclose{:}
+           +\mathopen{:}J_0[1,0]J_\nu[2,0]\mathclose{:}\right)+\cdots.
+\]
+In the commutant one uses the currents with the free contributions
+subtracted. Since the free factor has $k=-1$, $c=-6$, we have
+$k_{\rm comm}=k_{\rm full}+1$ and $c_{\rm comm}=c_{\rm full}+6$.
+
+\filbreak
+\subsection{Projection onto affine primaries}
+A positive mode $K^a_\ell$ lowers the conformal weight by $\ell$
+and the $SU(2)_R$ weight by at most one. Thus for $X$ with $h=m=s$
+only $K^-_1$ can act nontrivially. Put $e=K^+_{-1}$ and $f=K^-_1$,
+using the currents of the chosen algebra. At generic level the
+projector onto the kernel of $f$ is
+\begin{equation}\label{extremal}
+ \mathcal P_s X=\sum_{n\ge0}\frac{(-1)^n e^n f^n X}
+ {n!\,(k-2s+2)_n},\qquad (a)_n=a(a+1)\cdots(a+n-1).
+\end{equation}
+Since $[f,e]=k-2K^3_0$ and $K^3_0 f^n X=(s-n)f^n X$, we have
+\[
+ f e^n f^n X=e^n f^{n+1}X+n(k-2s+n+1)e^{n-1}f^n X.
+\]
+In $f\mathcal P_s X$ the second term cancels the first term
+at $n-1$. The sum terminates since each action of $f$ lowers
+the conformal weight by one. The first two terms at
+$s=2$ give the correction following \eqref{affine} before removing
+the free factor. In the commutant we instead apply the projector
+with level $k_{\rm comm}$ to $\pi X$. Evaluating both projections
+to all orders would require the nonlinear OPEs.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}
+\bibitem{FPW}
+V.~E.~Fern\'andez, N.~M.~Paquette and B.~R.~Williams,
+\emph{Twisted holography on $\mathrm{AdS}_3\times S^3\times K3$
+\& the planar chiral algebra}, \arxiv{2404.14318} (v3).
+\bibitem{GL}
+M.~R.~Gaberdiel and W.~Li,
+\emph{Structure of the $\mathcal N=4$ chiral algebra},
+\arxiv{2506.14655v2}.
+\bibitem{categorical}
+D.~Gaiotto, A.~L\'opez-Raven, H.~Silverans and K.~Zeng,
+\emph{Categorical 't Hooft expansion and chiral algebras},
+\arxiv{2411.00760}.
+\bibitem{FP}
+V.~E.~Fern\'andez and N.~M.~Paquette,
+\emph{Associativity is enough: an all-orders 2d chiral algebra
+for 4d form factors}, \arxiv{2412.17168}.
+Code available at \url{https://github.com/nmpaquette/Associativity}.
+\end{thebibliography}
+\end{document}
