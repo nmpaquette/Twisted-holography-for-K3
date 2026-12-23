@@ -35,6 +35,6 @@ Natalie M. Paquette, *Notes on twisted holography for AdS₃ × S³ × K3* (2026
 
 This work builds off of collaborations with K. Costello, V. Fernández, and B. Williams, whom I thank for being superlative researchers and collaborators.
 I am funded by the Simons Collaboration on Celestial Holography and by the DOE Early Career Research Program under award DE-SC0022924.
-I also acknowledge the ChatGPT for Academic Researchers Program for the use of ChatGPT 6.3 Astra, which provided technical assistance including finding errors, improving arguments, and in brainstorming (the length and scope of these notes are of course limited by my own bandwidth).
+I also acknowledge the ChatGPT for Academic Researchers Program for the use of GPT Astra 6.3, which helped check the arguments in these notes.
 
 
